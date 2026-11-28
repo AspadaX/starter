@@ -20,3 +20,7 @@ vim.g.lazyvim_python_ruff = "ruff"
 
 -- Neovim settings win across all projects
 vim.g.editorconfig = false
+
+-- Clipboard settings
+vim.g.clipboard = "osc52"
+vim.opt.clipboard = "unnamedplus"
